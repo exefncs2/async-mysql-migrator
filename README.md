@@ -52,3 +52,8 @@ python main.py --charset utf8mb4 --collation utf8mb4_unicode_ci
 # 執行單元測試
 python -m unittest discover -s tests -v
 ```
+
+## 版權與免責聲明（All Rights Reserved & Disclaimer）
+
+- **版權聲明**：本專案僅供個人作品展示與技術交流檢視，保留一切權利（All Rights Reserved）；未經作者書面同意，禁止用於商業用途、修改或再散布。
+- **免責聲明（Disclaimer）**：本專案依「現況（AS IS）」提供，不附帶任何明示或默示之擔保（包括但不限於適售性、特定用途適用性或無侵權保證）。任何因檢視、測試或使用本專案所導致之直接、間接、附帶或資料遺失等損害，作者概不承擔任何法律或賠償責任。
